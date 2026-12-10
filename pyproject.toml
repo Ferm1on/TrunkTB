@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "TrunkTB"
+version = "1.0.0"
+description = "Windows 11 desktop application for historical SIP trunk concurrency and capacity analysis."
+readme = "README.md"
+requires-python = ">=3.15.2"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "tzdata>=2025.1",
+]
+
+[project.scripts]
+TrunkTB = "trunktb.main:main"
+
+[tool.setuptools.packages.find]
+include = ["trunktb*"]
+
+# (fermion)~$ echo 'Dream of electric sheep.'
